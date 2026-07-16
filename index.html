@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pertamaku - Tailwind Version</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            plugins: [],
+        }
+    </script>
+    <style>
+        .light-mode {
+            background-color: #f8fafc !important;
+            color: #0f172a !important;
+        }
+        .light-mode #tombol-tema {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 light-mode:bg-slate-50 light-mode:text-slate-900
+             font-sans p-10 max-w-2xl mx-auto min-h-screen transition-colors duration-300">
+
+    <button id="tombol-tema" class="float-right bg-slate-800 
+    hover:bg-slate-700 text-slate-200 
+    font-bold py-2 px-4 rounded-full 
+    text-sm transition duration-200">☀️ Light Mode</button>
+    
+    <h1 class="text-3xl font-extrabold text-blue-400 
+    border-b-4 border-blue-500 pb-2 mb-2 tracking-wide">WEBSITE ENTRY COMPUTER</h1>
+    <p class="text-slate-400 italic mb-6">Pesan Hardware Komputer</p>
+
+    <div class="flex gap-3 mb-6">
+        <input type="text" id="input-hardware" placeholder="Masukan Nama Hardware :"
+               class="flex-1 bg-slate-800 border-2 border-slate-700 rounded-lg p-3 text-white
+                      placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+        <button id="tombol-saya" class="bg-emerald-500 hover:bg-emerald-600 text-white font-blod px-6 py-3
+                    rounded-lg transition duration-200 shadow-md">Tambah Hardware</button>
+    </div>
+
+    <input type="text" id="input-cari" placeholder="Cari Hardware di sini :"
+           class="w-full bg-slate-800 border-2 border-slate-700 rounded-lg p-3 mb-6 text-white
+                  placeholder-slate-500 focus:outline-none focus:border-blue-500 transition">
+
+    <h3 class="text-xl font-bold text-slate-300 mb-3">Daftar Hardware :</h3>
+    <ul id="daftar-utama" class="space-y-2"></ul>
+    <div id="total-stok" class="mt-6 text-xl font-bold text-emerald-400 bg-slate-800/50 p-4 rounded-lg border border-slate-700/50
+             inline-block"></div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
